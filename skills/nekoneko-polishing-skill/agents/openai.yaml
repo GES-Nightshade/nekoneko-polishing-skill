@@ -1,0 +1,7 @@
+interface:
+  display_name: "Nekoneko Polishing Skill"
+  short_description: "Translate and polish TCM guideline papers"
+  default_prompt: "Use $nekoneko-polishing-skill to translate or polish this TCM guideline-appraisal manuscript while preserving numbers, citations, and scientific meaning."
+
+policy:
+  allow_implicit_invocation: true
